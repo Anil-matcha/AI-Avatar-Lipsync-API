@@ -6,6 +6,7 @@ Synchronize generated speech or supplied audio to supported avatar/video workflo
 
 ## Related Projects
 
+- [AI Avatar Lipsync API on Hugging Face](https://huggingface.co/Muapi/AI-Avatar-Lipsync-API)
 - [Video-Face-Swap-API](https://github.com/Anil-matcha/Video-Face-Swap-API)
 - [AI-Music-API](https://github.com/Anil-matcha/AI-Music-API)
 - [HeyGen-Avatar-6-API](https://github.com/Anil-matcha/HeyGen-Avatar-6-API)
